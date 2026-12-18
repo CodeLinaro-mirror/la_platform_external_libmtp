@@ -10389,7 +10389,7 @@ ptp_free_object_prop(MTPObjectProp *prop)
 	ptp_free_propvalue(prop->DataType, &prop->Value);
 }
 
-#if 0
+#if 1
 /*
  * Allocate and default-initialize a few object properties.
  */
